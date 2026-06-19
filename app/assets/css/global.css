@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global CSS variables for Color Hunt Palette */
+:root {
+  --primary-color: #e87f24;
+  --secondary-color: #ffc81e;
+  --background-color: #ffffff;
+  --accent-color: #73a5ca;
+
+  /* Additional helper classes/variables if needed */
+  --text-color: #000000;
+}
+
+/* Global body styles or resetting default styles can be placed here */
+body {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+}

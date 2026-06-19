@@ -1,0 +1,70 @@
+<div class="min-h-screen bg-slate-50 p-8 text-text-primary font-sans">
+    <div class="max-w-6xl mx-auto bg-background rounded-2xl shadow-xl p-8 border border-slate-200">
+      <h1 class="text-3xl font-extrabold text-primary-600 mb-2">Nuxt 3 + Tailwind CSS v3</h1>
+      <p class="text-slate-600 mb-8">
+        Tailwind CSS v3 has been successfully integrated! Below is the color palette preview with your primary, secondary, and accent colors placed at the 500 gradient level.
+      </p>
+
+      <div class="space-y-8">
+        <!-- Primary Palette -->
+        <div>
+          <h2 class="text-lg font-bold text-primary-700 mb-3 capitalize">Primary (Orange: #e87f24)</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-6 lg:grid-cols-11 gap-2">
+            <div v-for="shade in [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]" :key="shade"
+                 :class="`bg-primary-${shade} ${shade >= 500 ? 'text-white' : 'text-primary-950'}`"
+                 class="p-3 rounded-lg shadow-sm flex flex-col justify-between text-xs font-semibold h-20">
+              <span>{{ shade }}</span>
+              <span class="opacity-80">bg-primary-{{ shade }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Palette -->
+        <div>
+          <h2 class="text-lg font-bold text-secondary-600 mb-3 capitalize">Secondary (Yellow: #ffc81e)</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-6 lg:grid-cols-11 gap-2">
+            <div v-for="shade in [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]" :key="shade"
+                 :class="`bg-secondary-${shade} ${shade >= 600 ? 'text-white' : 'text-secondary-950'}`"
+                 class="p-3 rounded-lg shadow-sm flex flex-col justify-between text-xs font-semibold h-20">
+              <span>{{ shade }}</span>
+              <span class="opacity-80">bg-secondary-{{ shade }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accent Palette -->
+        <div>
+          <h2 class="text-lg font-bold text-accent-600 mb-3 capitalize">Accent (Blue: #73a5ca)</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-6 lg:grid-cols-11 gap-2">
+            <div v-for="shade in [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]" :key="shade"
+                 :class="`bg-accent-${shade} ${shade >= 500 ? 'text-white' : 'text-accent-950'}`"
+                 class="p-3 rounded-lg shadow-sm flex flex-col justify-between text-xs font-semibold h-20">
+              <span>{{ shade }}</span>
+              <span class="opacity-80">bg-accent-{{ shade }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Background & Text Preview -->
+        <div class="border-t border-slate-200 pt-6">
+          <h2 class="text-lg font-bold text-slate-800 mb-3">Base Layout Colors</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-background border border-slate-200 rounded-lg p-4 flex items-center justify-between">
+              <div>
+                <div class="font-bold text-slate-900">Background Color</div>
+                <div class="text-xs text-slate-500">bg-background</div>
+              </div>
+              <div class="w-12 h-8 rounded border border-slate-300 bg-background"></div>
+            </div>
+            <div class="bg-background border border-slate-200 rounded-lg p-4 flex items-center justify-between">
+              <div>
+                <div class="font-bold text-text-primary">Primary Text Color</div>
+                <div class="text-xs text-slate-500">text-text-primary</div>
+              </div>
+              <div class="w-12 h-8 rounded border border-slate-300 bg-text-primary"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
